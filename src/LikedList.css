@@ -1,0 +1,65 @@
+.liked-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-height: 400px;
+  overflow-y: auto;
+  padding-right: 0.5rem;
+}
+
+/* Custom Scrollbar */
+.liked-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.liked-list::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 4px;
+}
+
+.liked-list::-webkit-scrollbar-thumb {
+  background: var(--primary);
+  border-radius: 4px;
+}
+
+.liked-card {
+  background: rgba(0, 0, 0, 0.2);
+  border-left: 4px solid var(--primary);
+  padding: 1rem;
+  border-radius: 0.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: transform 0.2s;
+}
+
+.liked-card:hover {
+  transform: translateX(4px);
+  background: rgba(0, 0, 0, 0.3);
+}
+
+.liked-content {
+  flex: 1;
+  padding-right: 1rem;
+}
+
+.liked-text {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+  font-weight: 300;
+}
+
+.liked-author {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.delete-btn {
+  color: #ef4444;
+  border-color: rgba(239, 68, 68, 0.2);
+}
+
+.delete-btn:hover {
+  background: #ef4444;
+  color: white;
+}
